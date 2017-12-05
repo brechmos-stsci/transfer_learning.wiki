@@ -1,7 +1,7 @@
 Table: Telescope Data
 * telescope id
 * telescope name
-* other info
+* other info (json format)
 
 Table Acquisition Id
 * acquisition id  
@@ -11,7 +11,7 @@ Table: Image Data
 * telescope id
 * acquisition id
 * sky location
-* image information (rgb/gray scale etc)
+* image information (json format: rgb/gray scale etc)
 * stored location (e.g., s3, filesystem etc)
 
 Table: Fingerprint Type
@@ -22,6 +22,6 @@ Table: Fingerprint Type
 Table: Fingerprints
 * fingerprint id
 * image data id
-* sub-region
+* sub-region (json format)
 * fingerprint type id
 * fingerprint
